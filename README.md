@@ -6,7 +6,7 @@
 
 ## Entry
 
-> Stir 1 cup flour, 2 tsp baking powder, 1 tbsp sugar, 1/4 tsp salt, 3/4 cup milk, 1 egg, and 2 tbsp melted butter, keeping it lumpy; rest 10 min, cook on medium, flip as bubbles pop, and brown 1 min.
+> Whip 1 egg white stiff to fold into 1 cup flour, 2 tsp baking powder, 1 tbsp sugar, 1/4 tsp salt, 3/4 cup milk, 1 yolk, and 2 tbsp melted butter rested 10 min; cook medium-low, flip as bubbles pop.
 
 ## How to Run
 
@@ -24,4 +24,4 @@ OUTPUT_DIR=./out python3 main.py
 
 ## Design Note
 
-A single semicolon-joined sentence fits a complete, cookable recipe in 198 printable ASCII characters: a thick 4:3 flour-to-milk ratio with baking powder, sugar, exact salt, egg, and melted butter; one memorable technique (keeping the batter lumpy to avoid overworking gluten); a 10-minute rest; medium pan heat; the popping-bubble flip cue; and a 1-minute finish on the second side.
+A single 197-character printable-ASCII sentence opens with one unmistakable fluff trick — whipping the egg white to stiff peaks — and sequences the rest correctly: the 4:3 flour-to-milk yolk batter (with baking powder, sugar, 1/4 tsp salt, and melted butter) rests 10 minutes before the whipped white is folded in so the foam stays airy, then cooks gently on medium-low and flips as bubbles pop.

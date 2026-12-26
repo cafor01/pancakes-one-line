@@ -4,9 +4,9 @@ import os
 from pathlib import Path
 
 ENTRY_TEXT = (
-    "Stir 1 cup flour, 2 tsp baking powder, 1 tbsp sugar, 1/4 tsp salt, "
-    "3/4 cup milk, 1 egg, and 2 tbsp melted butter, keeping it lumpy; "
-    "rest 10 min, cook on medium, flip as bubbles pop, and brown 1 min."
+    "Whip 1 egg white stiff to fold into 1 cup flour, 2 tsp baking powder, "
+    "1 tbsp sugar, 1/4 tsp salt, 3/4 cup milk, 1 yolk, and 2 tbsp melted butter "
+    "rested 10 min; cook medium-low, flip as bubbles pop."
 )
 
 
